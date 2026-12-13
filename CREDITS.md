@@ -1,17 +1,16 @@
 # Créditos
 
-- **Autor e responsável pelo projeto acadêmico:** Adalton Gomes Gerino.
+- **Responsável pelo projeto acadêmico:** Adalton Gomes Gerino.
 - **Instituição:** UniFECAF.
 - **Disciplina:** Game Development.
-- **Projeto:** Lost in Space.
+- **Projeto:** Lost in Space — The Last Signal.
 - **Engine e template:** Unity Technologies — Unity, Universal 2D e Universal Render Pipeline.
 
+Os recursos e pacotes originais da Unity permanecem sujeitos às respectivas licenças. A publicação pública deste repositório não concede automaticamente direitos de reutilização. Não foi atribuída uma licença de código aberto ao projeto.
 
-Os recursos e pacotes originais da Unity permanecem sujeitos às respectivas licenças.
+## Registro acadêmico
 
-## Transparência sobre o uso de ferramentas
-
-Adalton Gomes Gerino utilizou o OpenAI Codex na preparação do projeto, na implementação e revisão de código, na criação de testes e na documentação. A assistência também abrangeu a geração programática dos sprites provisórios, da arte dos três biomas, das animações, da trilha e dos efeitos sonoros. O registro de desenvolvimento distingue os testes automatizados das validações manuais.
+A declaração sobre a assistência utilizada está no [registro de assistência ao desenvolvimento](Documentation/ACADEMIC_DISCLOSURE.md).
 
 ## Etapa 02
 

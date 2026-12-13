@@ -107,6 +107,6 @@ Veja também o [registro de desenvolvimento](Documentation/DEVELOPMENT_LOG.md) e
 
 ## Créditos e licenciamento
 
-**Adalton Gomes Gerino** é o autor e responsável pelo projeto acadêmico, desenvolvido para a **UniFECAF**, disciplina de **Game Development**.
+**Adalton Gomes Gerino** é o responsável pelo projeto acadêmico, desenvolvido para a **UniFECAF**, na disciplina de **Game Development**.
 
-Consulte [CREDITS.md](CREDITS.md) para a origem dos recursos e a transparência sobre o uso do OpenAI Codex. Os recursos e pacotes da Unity permanecem sujeitos às respectivas licenças. Este repositório não atribui uma licença de código aberto ao projeto; sua publicação pública não concede automaticamente direitos de reutilização.
+Consulte CREDITS.md para informações sobre a origem dos recursos e licenciamento. Os recursos e pacotes da Unity permanecem sujeitos às respectivas licenças. A publicação pública deste repositório não concede automaticamente direitos de reutilização.
